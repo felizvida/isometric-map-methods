@@ -52,6 +52,7 @@
 !/toolkit/viewer/index.html
 !/.github/
 /.github/**
+!/.github/dependabot.yml
 !/.github/workflows/
 !/.github/workflows/ci.yml
 !/.github/ISSUE_TEMPLATE/
